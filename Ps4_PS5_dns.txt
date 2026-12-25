@@ -3,7 +3,7 @@
 ! Description: DNS block list that can be used for AdGuardHome.
 ! Homepage: https://github.com/MagicStuffCL/DnsblockListPS4PS5_Adguardhome
 ! License: GPLv3
-! Last modified: 2024-09-26T01:18:40.617Z
+! Last modified: 2026-12-25
 !
 ! Compiled by MagicStuff
 !
@@ -30,12 +30,6 @@
 0.0.0.0 gs-sec.ww.np.dl.playstation.net
 0.0.0.0 uef.np.dl.playstation.net
 0.0.0.0 ecode.np.cs.playstation.net
-||rsgameservices.com^
-||playstation.com^
-||epicgames.com^
-||gog.com^
-||cdpred.services^
-||cdprojekt.com^
 #EDITED FOR USE WITH Y2JB
 #0.0.0.0 www.youtube.cim
 #0.0.0.0 www.youtube.com
